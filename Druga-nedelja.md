@@ -7,6 +7,6 @@
 # **Plan za sledeću nedelju:**
 
 * Kreiranje igrača
-* Početi sa rešavanjem kolizija
+* Implementirati kretanje igrača
 
 
