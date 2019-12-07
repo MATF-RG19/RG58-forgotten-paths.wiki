@@ -5,4 +5,6 @@
 
 # **Plan za sledeću nedelju:**
 
-* Rešavanje kolizija
+* Implementacija kretanja kamere
+* Postavljanje teksture poda
+* Početi sa rešavanjem kolizija
