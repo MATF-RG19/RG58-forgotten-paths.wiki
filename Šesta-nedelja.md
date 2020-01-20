@@ -4,4 +4,5 @@
 
 # **Plan za sledeću nedelju:**
 
-* Dodati senčenje
+* Rešiti probleme sa prilaskom do samog zida
+* Rešiti probleme sa kolizijama
