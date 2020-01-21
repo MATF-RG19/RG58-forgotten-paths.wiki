@@ -9,4 +9,6 @@
 * Kreiranje igrača
 * Implementirati kretanje igrača
 
+# **Snimak trenutnog stanja**
 
+![](https://github.com/MATF-RG19/RG58-forgotten-paths/blob/master/Screenshots/druga_nedelja.png)
