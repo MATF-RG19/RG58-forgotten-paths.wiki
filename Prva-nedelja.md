@@ -9,6 +9,6 @@
 * Implementacija algoritma za generisanje proizvoljnog lavirinta
 * Podešavanje kamere i osvetljenja
 
-# **Snimak trenutnog stanja**
+# **Snimak trenutnog stanja programa:**
 
 ![](https://github.com/MATF-RG19/RG58-forgotten-paths/blob/master/Screenshots/prva_nedelja.png)
