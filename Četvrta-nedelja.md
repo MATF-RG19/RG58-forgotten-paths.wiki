@@ -9,6 +9,6 @@
 * Rešavanje kolizija
 * Refaktorisanje koda
 
-# **Snimak trenutnog stanja programa**
+# **Snimak trenutnog stanja programa:**
 
 ![](https://github.com/MATF-RG19/RG58-forgotten-paths/blob/master/Screenshots/cetvrta_nedelja1.gif)
